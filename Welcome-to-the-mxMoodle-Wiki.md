@@ -4,17 +4,17 @@
 - Sign out for lunch
 - Sign out during the evening
 
-# Deans' Office
+## Deans' Office
 - Submit an Advisor Selection Form
 - Submit a Rooming Form
 - Submit a Vacation Travel Form
 - Submit a Deans' Permission Form
 
-# Proctors
+## Proctors
 - Take attendance at an event
 - Weekday or Weekend Checkin
 
-# COVID subsystem
+## COVID subsystem
 - Submit a COVIDpass
 - Request a COVIDtest
 
